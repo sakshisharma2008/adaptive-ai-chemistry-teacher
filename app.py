@@ -7,7 +7,7 @@ client = genai.Client(
     api_key=st.secrets["GEMINI_API_KEY"]
 )
 
-MODEL = "gemini-3.8-flash"
+MODEL = "gemini-3.4-flash"
 
 
 # ---------------- SESSION ----------------
